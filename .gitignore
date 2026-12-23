@@ -2,3 +2,5 @@
 *.zwc.old
 oh-my-posh.zsh
 oh-my-posh-init.zsh
+.*.stamp
+.*.tmp.*
