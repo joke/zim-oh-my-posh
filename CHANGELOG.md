@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-oh-my-posh/compare/v1.0.1...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([ca881b5](https://github.com/joke/zim-oh-my-posh/commit/ca881b56547dc9fd79ec812dd04a2d4d59d5b336))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([538abd3](https://github.com/joke/zim-oh-my-posh/commit/538abd36c96285bb21aba28096b89b1fb23d348a))
+* skip dotfiles in the zsh hooks ([4ec876f](https://github.com/joke/zim-oh-my-posh/commit/4ec876f4a77c43fda542c289223c24d333466ee6))
+
 ## [1.0.1](https://github.com/joke/zim-oh-my-posh/compare/v1.0.0...v1.0.1) (2025-05-17)
 
 
