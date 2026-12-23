@@ -1,7 +1,6 @@
-((${+commands[oh-my-posh]} || ${+commands[asdf]} && ${+functions[_direnv_hook]})) && () {
+((${+commands[oh-my-posh]})) && () {
 
-  local command=${commands[oh-my-posh]:-"$(${commands[asdf]} which oh-my-posh 2>/dev/null)"}
-  [[ -z $command ]] && return 1
+  local command=${commands[oh-my-posh]}
 
   # generating init file
   local initfile=$1/oh-my-posh-init.zsh
